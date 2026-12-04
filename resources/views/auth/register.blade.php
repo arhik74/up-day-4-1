@@ -41,7 +41,7 @@
                         <input type="email" name="email" class="form-control" value="{{ old('email') }}" required>
                     </div>
                     <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
-                    <a href="{{ route('login') }}" class="btn btn-link">Еще не зарегистрированы? Регистрация</a>
+                    <a href="{{ route('login') }}" class="btn btn-link">УЖе зарегистрированы? Авторизация</a>
                 </form>
             </div>
         </div>
