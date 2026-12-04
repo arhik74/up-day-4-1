@@ -30,7 +30,6 @@ class AuthController extends Controller
         ]);
 
         $user = User::create([
-            'name'     => $data['fio'],
             'login'    => $data['login'],
             'fio'      => $data['fio'],
             'phone'    => $data['phone'],
